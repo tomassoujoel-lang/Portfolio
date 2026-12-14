@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOMASSOU DIGITAL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Idée : scène sombre neutre pour que les couleurs des projets ressortent ; une vidéo à la une, puis une grille de formats verticaux. */
+:root{
+  --bg:#0f1115;
+  --panel:#171a21;
+  --line:#2a2f3a;
+  --text:#f2efe9;
+  --muted:#a2a6b0;
+  --accent:#f2a03d;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"DM Sans","Segoe UI",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.05}
+a{color:inherit}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
+.brand{font-family:var(--display);font-weight:800;letter-spacing:.04em;text-decoration:none;font-size:18px}
+.brand span{color:var(--accent)}
+.nav{display:flex;gap:22px;font-size:15px}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--text)}
+@media (max-width:480px){.nav{gap:14px;font-size:14px}}
+</style>
+<header class="wrap top">
+  <a class="brand" href="#top">TOMASSOU <span>DIGITAL</span></a>
+  <nav class="nav" aria-label="Navigation">
+    <a href="#realisations">Réalisations</a>
+    <a href="#studio">Studio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<style>
+.hero{padding-block:56px 40px;display:grid;gap:24px}
+.hero h1{font-size:clamp(40px,7.4vw,92px);font-weight:800;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:52ch;color:var(--muted);font-size:19px;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:1px solid var(--line)}
+.btn.main{background:var(--accent);color:#1a1205;border-color:var(--accent)}
+.btn.main:hover{filter:brightness(1.08)}
+.btn.ghost:hover{border-color:var(--text)}
+</style>
+<section class="wrap hero" id="top">
+  <h1>Motion design qui fait <em>agir</em>.</h1>
+  <p>Motion designer au Bénin. Je crée des publicités animées pour les entreprises, pensées d'abord pour le téléphone.</p>
+  <div class="cta">
+    <a class="btn main" href="#realisations">Voir les projets</a>
+    <a class="btn ghost" href="#contact">Parler de votre projet</a>
+  </div>
+</section>
+
+<style>
+.sec{padding-block:56px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px;border-top:1px solid var(--line);padding-top:20px}
+.sec-head h2{font-size:clamp(28px,4vw,44px);font-weight:700}
+.sec-head span{color:var(--muted);font-size:15px}
+.feature{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:center;margin-bottom:56px}
+.feature video{width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;display:block}
+@media (max-width:780px){.feature{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px}
+.feature h3{font-size:clamp(28px,3.6vw,42px);margin-bottom:12px}
+.feature p{color:var(--muted);margin:0 0 14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.meta li{font-size:13.5px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;gap:12px;min-width:0}
+.card video{width:100%;aspect-ratio:9/16;background:#000;border-radius:14px;display:block;object-fit:cover}
+.card h3{font-size:22px}
+.card .tag{margin:0}
+</style>
+<main>
+<section class="wrap sec" id="realisations">
+  <div class="sec-head"><h2>Réalisations</h2><span>6 projets · appuyez sur lecture, le son est inclus</span></div>
+
+  <article class="feature">
+    <video controls preload="none" playsinline poster="media/jinukun.jpg" src="media/jinukun.mp4" aria-label="Motion design Jinukun Store, paniers festifs 2026"></video>
+    <div>
+      <span class="tag">Projet à la une</span>
+      <h3>Jinukun Store, paniers festifs 2026</h3>
+      <p>Motion design de fin d'année qui présente les 7 paniers festifs de la boutique.</p>
+      <ul class="meta"><li>Commerce</li><li>16:9</li><li>1 min 58</li></ul>
+    </div>
+  </article>
+
+  <div class="grid">
+    <article class="card">
+      <video controls preload="none" playsinline poster="media/nival.jpg" src="media/nival.mp4" aria-label="Publicité Nival Impact"></video>
+      <div><span class="tag">Immobilier</span><h3>Nival Impact</h3></div>
+      <ul class="meta"><li>9:16</li><li>24 s</li></ul>
+    </article>
+    <article class="card">
+      <video controls preload="none" playsinline poster="media/holina.jpg" src="media/holina.mp4" aria-label="Publicité Benin House"></video>
+      <div><span class="tag">Immobilier</span><h3>Benin House</h3></div>
+      <ul class="meta"><li>9:16</li><li>21 s</li></ul>
+    </article>
+    <article class="card">
+      <video controls preload="none" playsinline poster="media/gcitt.jpg" src="media/gcitt.mp4" aria-label="Motion design GCITT Benin SA"></video>
+      <div><span class="tag">Immobilier</span><h3>GCITT Benin SA</h3></div>
+      <ul class="meta"><li>9:16</li><li>35 s</li><li>Sound design</li></ul>
+    </article>
+    <article class="card">
+      <video controls preload="none" playsinline poster="media/momo.jpg" src="media/momo.mp4" aria-label="Publicité MTN MoMo"></video>
+      <div><span class="tag">Paiement mobile</span><h3>MTN MoMo</h3></div>
+      <ul class="meta"><li>9:16</li><li>30 s</li></ul>
+    </article>
+    <article class="card">
+      <video controls preload="none" playsinline poster="media/marosa.jpg" src="media/marosa.mp4" aria-label="Publicité Marosa traiteur"></video>
+      <div><span class="tag">Traiteur</span><h3>Marosa</h3></div>
+      <ul class="meta"><li>9:16</li><li>30 s</li></ul>
+    </article>
+  </div>
+</section>
+
+<style>
+.studio{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:center}
+.studio img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;display:block;border:1px solid var(--line)}
+.studio h2{font-size:clamp(28px,4vw,44px);margin-bottom:6px}
+.studio .role{color:var(--accent);font-weight:700;margin:0 0 18px}
+.studio p{color:var(--muted);max-width:58ch;margin:0 0 14px}
+@media (max-width:700px){.studio{grid-template-columns:minmax(0,1fr);gap:24px}.studio img{max-width:240px}}
+</style>
+<section class="wrap sec" id="studio">
+  <div class="sec-head"><h2 style="font-size:clamp(28px,4vw,44px)">Le studio</h2><span>Bénin</span></div>
+  <div class="studio">
+    <img src="media/joel.jpg" alt="Joël Tomassou, fondateur de TOMASSOU DIGITAL" width="480" height="480">
+    <div>
+      <h2 style="font-size:clamp(26px,3.4vw,38px)">Joël Tomassou</h2>
+      <p class="role">Motion designer, fondateur de TOMASSOU DIGITAL</p>
+      <p>Je suis motion designer. Avec TOMASSOU DIGITAL, je crée des publicités animées pour les entreprises. Chaque projet part du message à faire passer, puis du format où vos clients le verront : vertical pour le téléphone, horizontal pour un format plus large.</p>
+      <p>Image, texte animé, musique et voix sont travaillés ensemble pour que l'offre se comprenne en quelques secondes et se termine par un appel à l'action clair.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,5vw,56px);display:grid;gap:20px}
+.contact h2{font-size:clamp(30px,5vw,56px);max-width:16ch}
+.contact p{color:var(--muted);margin:0;max-width:52ch}
+.lines{display:grid;gap:6px;margin-top:6px;font-size:18px}
+.lines span{color:var(--muted);font-size:14px;display:block}
+</style>
+<section class="wrap sec" id="contact">
+  <div class="contact">
+    <h2>Une publicité animée pour votre entreprise ?</h2>
+    <p>Décrivez-moi votre activité et ce que vous voulez vendre.</p>
+    <div class="cta">
+      <a class="btn main" href="https://wa.me/2290199423016" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <a class="btn ghost" href="mailto:tomassoujoel@gmail.com">Envoyer un e-mail</a>
+    </div>
+    <div class="lines">
+      <div><span>WhatsApp et téléphone</span>+229 01 99 42 30 16</div>
+      <div><span>E-mail</span>tomassoujoel@gmail.com</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{padding:28px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<footer><div class="wrap">© 2026 TOMASSOU DIGITAL · Bénin</div></footer>
+
+<script>
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){
+    v.addEventListener('play',function(){
+      vids.forEach(function(o){ if(o!==v && !o.paused) o.pause(); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
