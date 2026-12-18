@@ -206,5 +206,11 @@ footer{padding:28px 0 44px;color:var(--muted);font-size:14px;border-top:1px soli
   });
 })();
 </script>
+<script>
+(function(){
+  var c=(new URLSearchParams(location.search).get('c')||'direct').slice(0,50);
+  fetch('https://dnsnczjfamcejncgwqwn.supabase.co/rest/v1/visites',{method:'POST',headers:{'Content-Type':'application/json','apikey':'sb_publishable_ddZabFqCeOvHc-Tb2l_C_g_yEhQ6tR-','Prefer':'return=minimal'},body:JSON.stringify({client:c,page:'portfolio'}),keepalive:true}).catch(function(){});
+})();
+</script>
 </body>
 </html>
